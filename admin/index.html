@@ -5,7 +5,7 @@
 #i{position:fixed;right:12px;top:calc(env(safe-area-inset-top) + 8px);display:none;font:600 14px system-ui;padding:8px 14px;border-radius:99px;border:0;background:#101615;color:#fff;z-index:9}</style></head><body>
 <button id="i">Install app</button><iframe id="f" allow="clipboard-write"></iframe>
 <script>
-var URL_="PASTE_YOUR_EXEC_URL_HERE?app=admin";document.getElementById('f').src=URL_+"";
+var URL_="https://script.google.com/macros/s/AKfycbw20enkaitIzGCSNdu86hadJRPY-zhvRqlarlXz-e7-hNXXP6E4Y9TF2HIZYyEbKhtY/exec?app=admin";document.getElementById('f').src=URL_+"";
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
 var dp,b=document.getElementById('i');addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;b.style.display='block'});
 b.onclick=function(){dp.prompt();dp.userChoice.then(function(){b.style.display='none'})};
