@@ -3,7 +3,7 @@
 <meta name="theme-color" content="#f3f4f2" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0f1413" media="(prefers-color-scheme: dark)"><title>WG Hub Admin</title>
 <style>html,body{margin:0;height:100%;background:#f3f4f2}@media(prefers-color-scheme:dark){html,body{background:#0f1413}}iframe{border:0;width:100%;height:100%;display:block}
 #i{position:fixed;right:12px;top:calc(env(safe-area-inset-top) + 8px);display:none;font:600 14px system-ui;padding:8px 14px;border-radius:99px;border:0;background:#101615;color:#fff;z-index:9}</style></head><body>
-<button id="i">Install app</button><iframe id="f" allow="clipboard-write"></iframe>
+<button id="i">Install app</button><iframe id="f" allow="clipboard-write; web-share"></iframe>
 <script>
 var URL_="https://script.google.com/macros/s/AKfycbw20enkaitIzGCSNdu86hadJRPY-zhvRqlarlXz-e7-hNXXP6E4Y9TF2HIZYyEbKhtY/exec?app=admin";document.getElementById('f').src=URL_+"";
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
